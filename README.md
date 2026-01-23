@@ -2,19 +2,29 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# نظام الإدارة الذكي - سنتر مس آلاء نجيب
 
-This contains everything you need to run your app locally.
+نظام متكامل لإدارة الطلاب والماليات مدعوم بالذكاء الاصطناعي.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1kcWOR6Z-ooevVBdOqUBexqCmC4rias82
+## التشغيل المحلي
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
+1. تثبيت المكتبات:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. إعداد مفتاح API في ملف `.env.local`:
+   `GEMINI_API_KEY=your_key_here`
+3. تشغيل التطبيق:
    `npm run dev`
+
+## الرفع على Netlify
+
+1. ارفع المشروع على مستودع GitHub.
+2. في Netlify، اختر "Add new site" ثم "Import an existing project".
+3. اختر المستودع الخاص بك.
+4. تأكد من إعدادات البناء:
+   - Build Command: `npm run build`
+   - Publish directory: `dist`
+5. **خطوة هامة:** اذهب إلى `Site configuration` > `Environment variables`.
+6. أضف متغيراً جديداً:
+   - Key: `GEMINI_API_KEY`
+   - Value: (ضع مفتاح Gemini الخاص بك هنا)
+7. اضغط على "Deploy site".
